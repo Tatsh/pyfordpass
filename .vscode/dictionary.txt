@@ -57,7 +57,6 @@ datatable
 datatables
 dealersearch
 debugpy
-delenv
 dili
 docstrings
 doctree
