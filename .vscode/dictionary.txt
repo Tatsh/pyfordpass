@@ -162,6 +162,7 @@ modindex
 monkeypatch
 myproject
 mypy
+mypyc
 namedtuples
 nera
 newtonsoft
