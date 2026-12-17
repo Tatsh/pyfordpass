@@ -12,6 +12,8 @@ appname
 aqtau
 aqtobe
 araguaina
+archflags
+archs
 asmera
 asyncio
 atyrau
@@ -46,6 +48,7 @@ coro
 countrycode
 coveragerc
 coverallsapp
+cpython
 crcc
 ctypes
 cuiaba
@@ -57,6 +60,7 @@ datatable
 datatables
 dealersearch
 debugpy
+delocate
 dili
 docstrings
 doctree
@@ -79,6 +83,7 @@ excinfo
 expvehiclealerts
 expvsureleasenotes
 externalnotificationrequest
+extractall
 fahp
 fakaofo
 famagusta
@@ -99,7 +104,9 @@ globaltoc
 gmfi
 godthab
 handoff
+hashlib
 hermosillo
+hexdigest
 hovd
 hoverxref
 htmlcov
@@ -126,6 +133,7 @@ languagecode
 lastexitcode
 launchable
 lextudio
+libcrypto
 libera
 libjsonnet
 librsvg
@@ -133,6 +141,7 @@ libsonnet
 licenseplate
 lindeman
 linters
+lipo
 locationtypes
 maceio
 magadan
@@ -213,6 +222,7 @@ roadsideassistancena
 rothera
 rstcheck
 rsvg
+rustup
 sablon
 salta
 sansio
@@ -226,12 +236,14 @@ setattr
 shellcheck
 shellformat
 shopt
+shutil
 signtool
 simferopol
 snapcore
 snapcraft
 soupsieve
 sphinxcontrib
+splitlines
 srednekolymsk
 srsm
 startschedule
@@ -260,6 +272,9 @@ ulyanovsk
 undraft
 undrafted
 unparseable
+urllib
+urlopen
+urlretrieve
 urville
 userauthorized
 ushuaia
