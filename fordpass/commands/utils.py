@@ -686,7 +686,7 @@ Reusable ``--json`` flag decorator paired with :py:func:`should_emit_json`.
 """
 
 
-def should_emit_json(as_json: bool) -> bool:  # ruff:ignore[boolean-type-hint-positional-argument]
+def should_emit_json(as_json: bool) -> bool:  # ruff:ignore[boolean-annotated-positional-parameter]
     """
     Decide whether a multi-value command should emit JSON.
 
